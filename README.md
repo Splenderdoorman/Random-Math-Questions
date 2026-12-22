@@ -6,4 +6,4 @@ It takes a random number from 1 to 20 and puts in variable 'a' and 'b'
 
 then from the operators array it takes one of those operator and puts in variable op
 
-then it prints that and askes the user for the answer before checking it calculates the answer and checks if it is equal to the users answer and then print 'True' or 'False'
+then it prints that and asks the user for the answer before checking it, then it calculates the answer and checks if the correct answer is equal to the users answer and then print 'True' or 'False'
